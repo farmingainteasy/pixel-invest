@@ -15,3 +15,11 @@ date,action,ticker,shares,price,value,gain_pct,reason
 2026-11-20,SELL,RBA.TO,9.2149,130.76,1204.94,-3.6,Safety switch: XIU below 200-day avg
 2026-11-20,SELL,DOL.TO,5.6764,216.61,1229.56,-1.6,Safety switch: XIU below 200-day avg
 2026-11-20,SELL,GIB-A.TO,10.6993,113.76,1217.15,-2.6,Safety switch: XIU below 200-day avg
+2026-11-27,BUY,DOL.TO,5.3803,223.19,1200.82,,Rank 1 by 3-month gain
+2026-11-27,BUY,WN.TO,10.1704,118.07,1200.82,,Rank 2 by 3-month gain
+2026-11-27,BUY,STN.TO,9.6413,124.55,1200.82,,Rank 3 by 3-month gain
+2026-11-27,BUY,CTC-A.TO,5.2746,227.66,1200.82,,Rank 4 by 3-month gain
+2026-11-27,BUY,L.TO,16.7385,71.74,1200.82,,Rank 5 by 3-month gain
+2026-11-27,BUY,FFH.TO,0.4453,2696.76,1200.82,,Rank 6 by 3-month gain
+2026-11-27,BUY,CAE.TO,30.0656,39.94,1200.82,,Rank 7 by 3-month gain
+2026-11-27,BUY,RBA.TO,8.6179,139.34,1200.82,,Rank 8 by 3-month gain
