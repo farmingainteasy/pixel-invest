@@ -3,7 +3,7 @@
   "ledger": {
     "start": "2026-11-13",
     "qqq_start": 54.54999923706055,
-    "cash": 4.547473508864641e-13,
+    "cash": 0.0,
     "positions": {
       "DOL.TO": {
         "shares": 5.380257878218575,
@@ -25,11 +25,6 @@
         "buy_price": 227.66000366210938,
         "buy_date": "2026-11-27"
       },
-      "L.TO": {
-        "shares": 16.738497417511667,
-        "buy_price": 71.73999786376953,
-        "buy_date": "2026-11-27"
-      },
       "FFH.TO": {
         "shares": 0.445282399852615,
         "buy_price": 2696.760009765625,
@@ -44,11 +39,16 @@
         "shares": 8.617911587015456,
         "buy_price": 139.33999633789062,
         "buy_date": "2026-11-27"
+      },
+      "SHOP.TO": {
+        "shares": 5.111587894479315,
+        "buy_price": 231.4499969482422,
+        "buy_date": "2026-12-11"
       }
     },
-    "last_processed": "2026-12-09",
-    "last_rebalance": "2026-12-04",
-    "data_through": "2026-12-10",
+    "last_processed": "2026-12-11",
+    "last_rebalance": "2026-12-11",
+    "data_through": "2026-12-11",
     "bench_units": 184.39009484348188,
     "dividends_received": 0.0
   }
