@@ -3,7 +3,7 @@
   "ledger": {
     "start": "2026-11-13",
     "qqq_start": 54.54999923706055,
-    "cash": 0.0,
+    "cash": 3.2748705565288456,
     "positions": {
       "DOL.TO": {
         "shares": 5.380257878218575,
@@ -46,10 +46,10 @@
         "buy_date": "2026-12-11"
       }
     },
-    "last_processed": "2026-12-11",
+    "last_processed": "2026-12-15",
     "last_rebalance": "2026-12-11",
-    "data_through": "2026-12-15",
+    "data_through": "2026-12-16",
     "bench_units": 184.39009484348188,
-    "dividends_received": 0.0
+    "dividends_received": 3.2748705565288456
   }
 }
