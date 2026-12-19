@@ -5,10 +5,10 @@
     "qqq_start": 523.1500244140625,
     "cash": 9743.563735264719,
     "positions": {},
-    "last_processed": "2026-12-16",
-    "last_rebalance": "2026-12-11",
+    "last_processed": "2026-12-18",
+    "last_rebalance": "2026-12-18",
     "data_through": "2026-12-18",
-    "bench_units": 19.13667016499968,
+    "bench_units": 19.180634978680732,
     "dividends_received": 0.0
   }
 }

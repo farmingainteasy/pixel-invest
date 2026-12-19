@@ -25,3 +25,7 @@ date,action,ticker,shares,price,value,gain_pct,reason
 2026-11-27,BUY,RBA.TO,8.6179,139.34,1200.82,,Rank 8 by 3-month gain
 2026-12-11,SELL,L.TO,16.7385,70.68,1183.08,-1.5,Fell to rank 20 (below 16)
 2026-12-11,BUY,SHOP.TO,5.1116,231.45,1183.08,,Rank 4 by 3-month gain
+2026-12-18,SELL,CTC-A.TO,5.2746,206.08,1086.99,-9.5,Fell to rank 25 (below 16)
+2026-12-18,SELL,RBA.TO,8.6179,130.57,1125.24,-6.3,Fell to rank 20 (below 16)
+2026-12-18,BUY,GIB-A.TO,9.2159,120.2,1107.75,,Rank 5 by 3-month gain
+2026-12-18,BUY,X.TO,17.3656,63.79,1107.75,,Rank 7 by 3-month gain
