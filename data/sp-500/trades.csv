@@ -39,3 +39,23 @@ date,action,ticker,shares,price,value,gain_pct,reason
 2026-11-20,SELL,KR,7.0621,68.44,483.33,-3.3,Safety switch: SPY below 200-day avg
 2026-11-20,SELL,GDDY,4.3814,99.53,436.08,-12.8,Safety switch: SPY below 200-day avg
 2026-11-20,SELL,HCA,1.0019,475.57,476.48,-4.7,Safety switch: SPY below 200-day avg
+2026-12-24,BUY,CHTR,2.5173,184.47,464.36,,Rank 1 by 3-month gain
+2026-12-24,BUY,APP,0.9183,505.65,464.36,,Rank 2 by 3-month gain
+2026-12-24,BUY,GEN,14.1487,32.82,464.36,,Rank 3 by 3-month gain
+2026-12-24,BUY,CBOE,1.2437,373.37,464.36,,Rank 4 by 3-month gain
+2026-12-24,BUY,PTC,2.3579,196.94,464.36,,Rank 5 by 3-month gain
+2026-12-24,BUY,IDXX,0.6342,732.14,464.36,,Rank 6 by 3-month gain
+2026-12-24,BUY,CDW,2.4692,188.06,464.36,,Rank 7 by 3-month gain
+2026-12-24,BUY,CCL,15.2199,30.51,464.36,,Rank 8 by 3-month gain
+2026-12-24,BUY,CCI,5.0534,91.89,464.36,,Rank 9 by 3-month gain
+2026-12-24,BUY,BIIB,1.5253,304.43,464.36,,Rank 10 by 3-month gain
+2026-12-24,BUY,PANW,0.927,500.95,464.36,,Rank 11 by 3-month gain
+2026-12-24,BUY,REGN,0.4425,1049.51,464.36,,Rank 12 by 3-month gain
+2026-12-24,BUY,CASY,0.5925,783.73,464.36,,Rank 13 by 3-month gain
+2026-12-24,BUY,DPZ,1.2265,378.61,464.36,,Rank 14 by 3-month gain
+2026-12-24,BUY,DLTR,3.1523,147.31,464.36,,Rank 15 by 3-month gain
+2026-12-24,BUY,ROL,12.0083,38.67,464.36,,Rank 16 by 3-month gain
+2026-12-24,BUY,DIS,3.4076,136.27,464.36,,Rank 17 by 3-month gain
+2026-12-24,BUY,ACN,2.0569,225.76,464.36,,Rank 18 by 3-month gain
+2026-12-24,BUY,RCL,1.5006,309.44,464.36,,Rank 19 by 3-month gain
+2026-12-24,BUY,VRSK,2.1553,215.45,464.36,,Rank 20 by 3-month gain
